@@ -16,3 +16,4 @@
 <img width="2560" height="1440" alt="Screenshot 2026-12-03 at 23 50 41" src="https://github.com/user-attachments/assets/8e71cc04-b459-461a-81dc-d9d2710a9402" />
 <img width="899" height="726" alt="hex3wire" src="https://github.com/user-attachments/assets/d69d2c0a-c1e9-436d-81cf-acac05fbf3ff" />
 <img width="900" height="701" alt="hex4wire" src="https://github.com/user-attachments/assets/dafa0d17-0374-416e-9600-447b5fc2fc35" />
+scratchy, but reminds me of the p-adics
